@@ -1,0 +1,4 @@
+interface:
+  display_name: "建筑局部改造与修复"
+  short_description: "根据圈注与参考图修改建筑局部，核对梁柱、楼板和透视，保留整体构图"
+  default_prompt: "使用 $architectural-image-edit，根据我的圈注和参考图修改建筑局部，保留其他区域，检查结构表达并生成干净成图。"
